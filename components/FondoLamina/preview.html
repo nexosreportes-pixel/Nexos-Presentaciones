@@ -1,0 +1,57 @@
+<!-- @dsCard group="Layouts" height=260 width=940 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body{margin:0;padding:20px;background:#fff;font-family:"Aptos",Calibri,Arial,sans-serif;}
+  .row{display:flex;gap:14px;flex-wrap:wrap;}
+  .wrap{display:flex;flex-direction:column;gap:6px;}
+  .label{font-size:11px;color:#6B7280;font-family:"Aptos Display",Calibri,Arial,sans-serif;font-weight:600;}
+  .slide{position:relative;width:215px;height:121px;overflow:hidden;border:1px solid #eee;}
+  .logo{position:absolute;left:3.75%;top:2.68%;display:flex;align-items:center;gap:4px;font-family:"Aptos Display";font-weight:700;font-size:11px;}
+  .dot{width:7px;height:7px;border-radius:50%;}
+  .pagenum{position:absolute;left:3.13%;bottom:4.13%;font-family:"Courier New",monospace;font-weight:400;font-size:10px;}
+  .tagline{position:absolute;left:9.77%;bottom:4.13%;font-weight:600;font-size:8px;}
+
+  .blanco{background:#FFFFFF;}
+  .blanco .logo{color:#171717;} .blanco .dot{background:#1766FF;}
+  .blanco .pagenum{color:#1766FF;} .blanco .tagline{color:#BFBFBF;}
+
+  .gris{background:#F3F4F6;}
+  .gris .logo{color:#171717;} .gris .dot{background:#1766FF;}
+  .gris .pagenum{color:#1766FF;} .gris .tagline{color:#9CA3AF;}
+
+  .azul{background:#1766FF;}
+  .azul .logo{color:#FFFFFF;} .azul .dot{background:#FFFFFF;}
+  .azul .pagenum{color:#FFFFFF;} .azul .tagline{color:#C9DEFF;}
+
+  .azuloscuro{background:#00297A;}
+  .azuloscuro .logo{color:#FFFFFF;} .azuloscuro .dot{background:#FFFFFF;}
+  .azuloscuro .pagenum{color:#FFFFFF;} .azuloscuro .tagline{color:#C9DEFF;}
+
+  .negro{background:#171717;}
+  .negro .logo{color:#FFFFFF;} .negro .dot{background:#FFFFFF;}
+  .negro .pagenum{color:#1766FF;} .negro .tagline{color:#BFBFBF;}
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="wrap"><div class="label">Blanco</div>
+      <div class="slide blanco"><div class="logo"><span class="dot"></span>nexos</div><div class="pagenum">2</div><div class="tagline">análisis · estrategia · acción</div></div>
+    </div>
+    <div class="wrap"><div class="label">Gris claro</div>
+      <div class="slide gris"><div class="logo"><span class="dot"></span>nexos</div><div class="pagenum">3</div><div class="tagline">análisis · estrategia · acción</div></div>
+    </div>
+    <div class="wrap"><div class="label">Azul Nexos</div>
+      <div class="slide azul"><div class="logo"><span class="dot"></span>nexos</div><div class="pagenum">4</div><div class="tagline">análisis · estrategia · acción</div></div>
+    </div>
+    <div class="wrap"><div class="label">Azul oscuro</div>
+      <div class="slide azuloscuro"><div class="logo"><span class="dot"></span>nexos</div><div class="pagenum">5</div><div class="tagline">análisis · estrategia · acción</div></div>
+    </div>
+    <div class="wrap"><div class="label">Negro</div>
+      <div class="slide negro"><div class="logo"><span class="dot"></span>nexos</div><div class="pagenum">6</div><div class="tagline">análisis · estrategia · acción</div></div>
+    </div>
+  </div>
+</body>
+</html>

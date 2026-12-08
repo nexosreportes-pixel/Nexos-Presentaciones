@@ -1,0 +1,3 @@
+Tarjeta de esquinas muy redondeadas (radius-lg) de 5,62 × 5,30 cm (prácticamente cuadrada), con una cifra grande (Aptos Display, 54 pt, regular — no negrita) y una etiqueta debajo (Aptos, 20 pt, regular). Alterna fondo blanco, grafito y azul Nexos para crear ritmo en una grilla. Tamaños y proporciones medidos directamente del XML de `slides_2.pptx` (lámina "Nuestro propósito", grilla de 8 tarjetas en 4 columnas × 2 filas).
+
+Usar en grillas de 3 a 8 tarjetas para KPIs, hitos o cifras institucionales (años de experiencia, clientes, regiones, etc.), como en la lámina "Nuestro propósito" del archivo de referencia.

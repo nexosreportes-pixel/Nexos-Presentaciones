@@ -1,0 +1,37 @@
+<!-- @dsCard group="Fundamentos" height=420 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body{margin:0;padding:24px;font-family:"Aptos",Calibri,Arial,sans-serif;background:#fff;}
+  h3{font-family:"Aptos Display",Calibri,Arial,sans-serif;font-size:14px;color:#6B7280;letter-spacing:normal;margin:0 0 10px;}
+  .row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px;}
+  .row.sem{grid-template-columns:repeat(3,1fr);max-width:600px;}
+  .swatch{border-radius:16px;padding:12px;min-height:72px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #eee;}
+  .swatch .name{font-weight:700;font-size:13px;}
+  .swatch .hex{font-size:12px;opacity:.85;margin-top:2px;}
+</style>
+</head>
+<body>
+  <h3>Colores principales</h3>
+  <div class="row">
+    <div class="swatch" style="background:#1766FF;color:#fff;"><div class="name">Azul Nexos</div><div class="hex">#1766FF</div></div>
+    <div class="swatch" style="background:#FFFFFF;color:#171717;border:1px solid #ddd;"><div class="name">Blanco</div><div class="hex">#FFFFFF</div></div>
+    <div class="swatch" style="background:#171717;color:#fff;"><div class="name">Grafito</div><div class="hex">#171717</div></div>
+    <div class="swatch" style="background:#F3F4F6;color:#171717;"><div class="name">Gris claro</div><div class="hex">#F3F4F6</div></div>
+  </div>
+  <h3>Colores secundarios</h3>
+  <div class="row" style="grid-template-columns:repeat(3,1fr);max-width:600px;">
+    <div class="swatch" style="background:#BFBFBF;color:#171717;"><div class="name">Gris oscuro</div><div class="hex">#BFBFBF</div></div>
+    <div class="swatch" style="background:#C9DEFF;color:#171717;"><div class="name">Azul claro</div><div class="hex">#C9DEFF</div></div>
+    <div class="swatch" style="background:#00297A;color:#fff;"><div class="name">Azul oscuro</div><div class="hex">#00297A</div></div>
+  </div>
+  <h3>Colores semánticos (solo datos y estados)</h3>
+  <div class="row sem">
+    <div class="swatch" style="background:#00D682;color:#171717;"><div class="name">Positivo</div><div class="hex">#00D682</div></div>
+    <div class="swatch" style="background:#F7CB56;color:#171717;"><div class="name">Neutro / atención</div><div class="hex">#F7CB56</div></div>
+    <div class="swatch" style="background:#F25755;color:#fff;"><div class="name">Negativo</div><div class="hex">#F25755</div></div>
+  </div>
+</body>
+</html>

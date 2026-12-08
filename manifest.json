@@ -1,0 +1,387 @@
+{
+  "manifestVersion": 3,
+  "name": "Nexos — Presentaciones",
+  "namespace": "NexosSlides",
+  "files": [
+    "components/EscalaTipografica/README.md",
+    "components/FondoLamina/README.md",
+    "components/MetricaDestacada/README.md",
+    "components/PaletaColor/README.md",
+    "components/PasoNumerado/README.md",
+    "components/PiePagina/README.md",
+    "components/Portada/README.md",
+    "components/Portadilla/README.md",
+    "direccion-de-arte.md",
+    "especificacion-tecnica-pptx.md",
+    "fonts/Aptos-Bold.ttf",
+    "fonts/Aptos-Display-Bold.ttf",
+    "fonts/Aptos-Display.ttf",
+    "fonts/Aptos-SemiBold.ttf",
+    "fonts/Aptos.ttf",
+    "fuentes-de-imagenes.md",
+    "graficos-nativos.md",
+    "layouts.md",
+    "patron-diapositivas.md",
+    "perfil-fotografico-nexos.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "EscalaTipografica",
+      "group": "Fundamentos",
+      "summary": "Las siete jerarquías tipográficas obligatorias del sistema, con su tamaño, peso y uso real, más la numeración de procesos."
+    },
+    {
+      "name": "FondoLamina",
+      "group": "Layouts",
+      "summary": "Las cinco variantes oficiales de fondo de lámina, medidas directamente en el XML de slides_2.pptx (layouts \"Blanco Nexos\", \"Gris Nexos\", \"Azul Nexos\", \"Azul os…"
+    },
+    {
+      "name": "MetricaDestacada",
+      "group": "Componentes",
+      "summary": "Tarjeta de esquinas muy redondeadas (radius-lg) de 5,62 × 5,30 cm (prácticamente cuadrada), con una cifra grande (Aptos Display, 54 pt, regular — no negrita) y…"
+    },
+    {
+      "name": "PaletaColor",
+      "group": "Fundamentos",
+      "summary": "Referencia visual de los diez colores oficiales de Nexos con su código HEX y su uso autorizado."
+    },
+    {
+      "name": "PasoNumerado",
+      "group": "Componentes",
+      "summary": "Numeración grande \"01, 02…\" en Aptos Display Light 40 pt azul Nexos, seguida de un subtítulo (Jerarquía 4, 20 pt) y un cuerpo breve (Jerarquía 5, 14 pt)."
+    },
+    {
+      "name": "PiePagina",
+      "group": "Componentes",
+      "summary": "Pie fijo de toda lámina de contenido: numeración de lámina en azul Nexos (estilo pie-numero, Aptos Mono 9 pt, regular — no Aptos Display) en una caja de 1,61 ×…"
+    },
+    {
+      "name": "Portada",
+      "group": "Layouts",
+      "summary": "Lámina de apertura de toda presentación Nexos."
+    },
+    {
+      "name": "Portadilla",
+      "group": "Layouts",
+      "summary": "Lámina de apertura de capítulo o sección."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "nexos-logo-original.png",
+        "nexos-logo-blanco.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/nexos-logo-original.png",
+          "id": "04d40c1ab792f9641c1c72795922b279"
+        },
+        {
+          "path": "assets/Logos/nexos-logo-blanco.png",
+          "id": "7847f3f3e009221fcb862f67dbca6600"
+        }
+      ]
+    },
+    {
+      "name": "Iconos",
+      "tile": "s",
+      "order": [
+        "icon-account-balance.png",
+        "icon-calendar-month.png",
+        "icon-campaign.png",
+        "icon-chat.png",
+        "icon-check-circle.png",
+        "icon-description.png",
+        "icon-diversity-4.png",
+        "icon-flag-2.png",
+        "icon-forum.png",
+        "icon-groups.png",
+        "icon-handshake.png",
+        "icon-hub.png",
+        "icon-location-on.png",
+        "icon-mail.png",
+        "icon-target.png",
+        "icon-verified.png",
+        "icon-verified-user.png",
+        "icon-warning.png",
+        "icon-public.png",
+        "icon-trending-up.png",
+        "icon-balance.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Iconos/icon-account-balance.png",
+          "id": "c53a7cfc9ea3e1db565fa66c5ea992f8"
+        },
+        {
+          "path": "assets/Iconos/icon-calendar-month.png",
+          "id": "bf4e725ce0ff5e8f8c63a2b8b3013fbd"
+        },
+        {
+          "path": "assets/Iconos/icon-campaign.png",
+          "id": "5461abf2579a9716a3c511bc688a1590"
+        },
+        {
+          "path": "assets/Iconos/icon-chat.png",
+          "id": "d12fe3cb971fe41125069daa8b7cde2c"
+        },
+        {
+          "path": "assets/Iconos/icon-check-circle.png",
+          "id": "8ea700a2a871ca5134b67cceff88d27c"
+        },
+        {
+          "path": "assets/Iconos/icon-description.png",
+          "id": "061df9aceb4dca2ce5eab4bb8bbbab60"
+        },
+        {
+          "path": "assets/Iconos/icon-diversity-4.png",
+          "id": "a65529fe55d270158ebfbb199098884e"
+        },
+        {
+          "path": "assets/Iconos/icon-flag-2.png",
+          "id": "fbebe0eddb1873e622f5a344c5d98ce7"
+        },
+        {
+          "path": "assets/Iconos/icon-forum.png",
+          "id": "6fc2e877bef669444cf5dcd155d452ef"
+        },
+        {
+          "path": "assets/Iconos/icon-groups.png",
+          "id": "0ca9372b68aa11a5e527f6e6bf54c1fe"
+        },
+        {
+          "path": "assets/Iconos/icon-handshake.png",
+          "id": "45efc11d445621a7f563875e41cdd74b"
+        },
+        {
+          "path": "assets/Iconos/icon-hub.png",
+          "id": "d23dcb4115ecc85161e4db762948e26e"
+        },
+        {
+          "path": "assets/Iconos/icon-location-on.png",
+          "id": "584ed4ba0fcae960bafe0969a6d87e7f"
+        },
+        {
+          "path": "assets/Iconos/icon-mail.png",
+          "id": "97466795ee7fd5164a63c2a4e308171d"
+        },
+        {
+          "path": "assets/Iconos/icon-target.png",
+          "id": "4a066d95861a624ec48b351d36268bc3"
+        },
+        {
+          "path": "assets/Iconos/icon-verified.png",
+          "id": "f9e7f14a8a691dab832253d8c5d000c6"
+        },
+        {
+          "path": "assets/Iconos/icon-verified-user.png",
+          "id": "73a2c83d73136dbdea9c9638597f31a1"
+        },
+        {
+          "path": "assets/Iconos/icon-warning.png",
+          "id": "df66225f11ea856f3f5c0e829e3dc0fe"
+        },
+        {
+          "path": "assets/Iconos/icon-public.png",
+          "id": "5db7e8fe9e0df8f0222a2791a1668c83"
+        },
+        {
+          "path": "assets/Iconos/icon-trending-up.png",
+          "id": "b872cee79798e8e0dba08a99dc23c0f7"
+        },
+        {
+          "path": "assets/Iconos/icon-balance.png",
+          "id": "d980eaa93171b41a81b86b327011fae2"
+        }
+      ]
+    },
+    {
+      "name": "Guías de grilla",
+      "order": [
+        "guia-grilla-6-columnas.png",
+        "guia-grilla-8-columnas.png",
+        "guia-grilla-10-columnas.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Guías de grilla/guia-grilla-6-columnas.png",
+          "id": "c45a245701792d104e91d5c4f1408bb9"
+        },
+        {
+          "path": "assets/Guías de grilla/guia-grilla-8-columnas.png",
+          "id": "74a53c4a909f213b198b5a5ab029169a"
+        },
+        {
+          "path": "assets/Guías de grilla/guia-grilla-10-columnas.png",
+          "id": "a8ea86691c27e1c20c9462e47032ad87"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Guías de grilla/guia-grilla-10-columnas.png": {
+        "store": "blob",
+        "id": "a8ea86691c27e1c20c9462e47032ad87",
+        "bytes": 9086,
+        "type": "image/png"
+      },
+      "assets/Guías de grilla/guia-grilla-6-columnas.png": {
+        "store": "blob",
+        "id": "c45a245701792d104e91d5c4f1408bb9",
+        "bytes": 8673,
+        "type": "image/png"
+      },
+      "assets/Guías de grilla/guia-grilla-8-columnas.png": {
+        "store": "blob",
+        "id": "74a53c4a909f213b198b5a5ab029169a",
+        "bytes": 8604,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-account-balance.png": {
+        "store": "blob",
+        "id": "c53a7cfc9ea3e1db565fa66c5ea992f8",
+        "bytes": 709,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-balance.png": {
+        "store": "blob",
+        "id": "d980eaa93171b41a81b86b327011fae2",
+        "bytes": 1211,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-calendar-month.png": {
+        "store": "blob",
+        "id": "bf4e725ce0ff5e8f8c63a2b8b3013fbd",
+        "bytes": 901,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-campaign.png": {
+        "store": "blob",
+        "id": "5461abf2579a9716a3c511bc688a1590",
+        "bytes": 987,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-chat.png": {
+        "store": "blob",
+        "id": "d12fe3cb971fe41125069daa8b7cde2c",
+        "bytes": 566,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-check-circle.png": {
+        "store": "blob",
+        "id": "8ea700a2a871ca5134b67cceff88d27c",
+        "bytes": 1563,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-description.png": {
+        "store": "blob",
+        "id": "061df9aceb4dca2ce5eab4bb8bbbab60",
+        "bytes": 539,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-diversity-4.png": {
+        "store": "blob",
+        "id": "a65529fe55d270158ebfbb199098884e",
+        "bytes": 1842,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-flag-2.png": {
+        "store": "blob",
+        "id": "fbebe0eddb1873e622f5a344c5d98ce7",
+        "bytes": 544,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-forum.png": {
+        "store": "blob",
+        "id": "6fc2e877bef669444cf5dcd155d452ef",
+        "bytes": 648,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-groups.png": {
+        "store": "blob",
+        "id": "0ca9372b68aa11a5e527f6e6bf54c1fe",
+        "bytes": 1159,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-handshake.png": {
+        "store": "blob",
+        "id": "45efc11d445621a7f563875e41cdd74b",
+        "bytes": 2033,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-hub.png": {
+        "store": "blob",
+        "id": "d23dcb4115ecc85161e4db762948e26e",
+        "bytes": 2052,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-location-on.png": {
+        "store": "blob",
+        "id": "584ed4ba0fcae960bafe0969a6d87e7f",
+        "bytes": 1352,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-mail.png": {
+        "store": "blob",
+        "id": "97466795ee7fd5164a63c2a4e308171d",
+        "bytes": 854,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-public.png": {
+        "store": "blob",
+        "id": "5db7e8fe9e0df8f0222a2791a1668c83",
+        "bytes": 1441,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-target.png": {
+        "store": "blob",
+        "id": "4a066d95861a624ec48b351d36268bc3",
+        "bytes": 1861,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-trending-up.png": {
+        "store": "blob",
+        "id": "b872cee79798e8e0dba08a99dc23c0f7",
+        "bytes": 703,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-verified-user.png": {
+        "store": "blob",
+        "id": "73a2c83d73136dbdea9c9638597f31a1",
+        "bytes": 1198,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-verified.png": {
+        "store": "blob",
+        "id": "f9e7f14a8a691dab832253d8c5d000c6",
+        "bytes": 1798,
+        "type": "image/png"
+      },
+      "assets/Iconos/icon-warning.png": {
+        "store": "blob",
+        "id": "df66225f11ea856f3f5c0e829e3dc0fe",
+        "bytes": 1174,
+        "type": "image/png"
+      },
+      "assets/Logos/nexos-logo-blanco.png": {
+        "store": "blob",
+        "id": "7847f3f3e009221fcb862f67dbca6600",
+        "bytes": 68419,
+        "type": "image/png"
+      },
+      "assets/Logos/nexos-logo-original.png": {
+        "store": "blob",
+        "id": "04d40c1ab792f9641c1c72795922b279",
+        "bytes": 100247,
+        "type": "image/png"
+      }
+    },
+    "blobBytesUsed": 220164
+  }
+}

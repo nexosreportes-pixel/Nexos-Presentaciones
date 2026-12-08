@@ -1,0 +1,3 @@
+Lámina de apertura de toda presentación Nexos. Fondo a lámina completa (fotografía con velo azul Nexos, o azul sólido), isotipo en versión blanca arriba a la izquierda a tamaño portada (5,39 × 3,03 cm — unas 2,5 veces más ancho que el logotipo estándar del resto de las láminas), título Jerarquía 1 (54 pt) ocupando aprox. el 53% del ancho en el tercio inferior, tagline "análisis · estrategia · acción" dispuesto como lista vertical sin viñetas (una palabra por línea, Aptos 16 pt) debajo del título, y fecha/proyecto en Aptos 12 pt como metadato a la derecha. Todas las medidas están tomadas directamente del XML de `slides_2.pptx`.
+
+Usar solo como primera lámina. Para aperturas de capítulo usar el componente **Portadilla**.
